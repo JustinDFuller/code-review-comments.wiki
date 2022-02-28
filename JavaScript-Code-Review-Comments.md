@@ -25,3 +25,5 @@ if (canShow) {
 
 return null
 ```
+
+Reason: Yes, this takes up more space on the page. Yes, this repeats the `return null` line. But, this is trades verbosity for clarity. It should be easier to read and reason about.
